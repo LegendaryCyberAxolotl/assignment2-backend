@@ -2,7 +2,7 @@ const validateProfile = (req, res, next) => {
     const body = req.body || {};
     const required = ['name', 'email', 'title', 'biography'];
     
-    const invalid = reqiered.filter(
+    const invalid = requiered.filter(
         (field) => typeof body[field] !== 'string' || body[field].trim() === ''
     );
 
